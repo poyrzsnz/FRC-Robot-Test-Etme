@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/actionlogpanel.tsx","./src/components/codeeditorpanel.tsx","./src/components/fieldcanvas.tsx","./src/components/mechanismcanvas.tsx","./src/components/playbackbar.tsx","./src/engine/parser.ts","./src/engine/simulator.ts","./src/engine/templates.ts","./src/engine/types.ts"],"version":"5.9.3"}
